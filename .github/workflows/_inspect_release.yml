@@ -1,0 +1,23 @@
+name: Inspect release asset
+
+on:
+  workflow_dispatch:
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Download release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/rel
+          gh release download 2 --repo alxbykov-dev/assets --dir /tmp/rel
+          ls -lh /tmp/rel
+          unzip -l /tmp/rel/*.zip | head -200
+          echo "=== TOTAL FILES ==="
+          unzip -Z1 /tmp/rel/*.zip | wc -l
+          echo "=== UNCOMPRESSED SIZE ==="
+          unzip -l /tmp/rel/*.zip | tail -2
