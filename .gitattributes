@@ -1,0 +1,11 @@
+# Текстовые файлы проекта — LF, бинарники не трогаем
+* text=auto eol=lf
+*.wasm binary
+*.tar.gz binary
+*.zip binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff2 binary

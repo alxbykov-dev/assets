@@ -22,3 +22,10 @@ tool-results/
 upload/
 .vercel/
 .DS_Store
+
+# песочница и временные инструменты
+.work/
+
+# Архивы резервных копий (см. backups/README.md и docs/VERSIONING.md)
+# Хранятся на диске и в релизах GitHub, в Git не коммитятся
+*.zip
