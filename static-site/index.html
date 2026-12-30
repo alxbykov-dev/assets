@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DAF International — Фонд дистрессовых активов</title>
+<meta name="description" content="Международный фонд дистрессовых активов: каталог аукционных платформ, стратегия 2025–2028+">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#hero">DAF <span>International</span></a>
+    <nav class="nav-links">
+      <a href="#roadmap">Стратегия</a>
+      <a href="#platforms">Платформы</a>
+      <a href="#rating">Рейтинг стран</a>
+      <a href="#legal">Юр.лица</a>
+      <a href="#agents">Агенты</a>
+      <a href="#fund">Фонд</a>
+    </nav>
+    <span class="version-badge">v2.41</span>
+  </div>
+</header>
+
+<section id="hero" class="hero">
+  <div class="container">
+    <p class="eyebrow">Стратегия 2025–2028+ · Локальная сборка · декабрь 2026</p>
+    <h1>Международный фонд<br>дистрессовых активов</h1>
+    <p class="lead">Полная инвестиционная стратегия: каталог мировых аукционов и рейтинг стран,
+      оффшорная структура фонда с SPV, дорожная карта на 4 фазы — от первых пилотных сделок
+      $5K до мультистранового масштабирования $1M+.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#roadmap">Изучить стратегию</a>
+      <a class="btn btn-ghost" href="#platforms">Смотреть платформы</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>125K+</b><span>авто-лотов</span></div>
+      <div class="stat"><b>55K+</b><span>недвижимость</span></div>
+      <div class="stat"><b>Авиа / спецтехника</b><span>и бизнесы</span></div>
+      <div class="stat"><b>200 000+</b><span>лотов в мире</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="metrics">
+  <div class="container metrics-grid">
+    <div class="metric"><b>30–70%</b><span>ROI на 1-й фазе</span></div>
+    <div class="metric"><b id="stat-platforms">106</b><span>аукционных платформ</span></div>
+    <div class="metric"><b id="stat-countries">35</b><span>стран в рейтинге</span></div>
+    <div class="metric"><b>7</b><span>юрисдикций для фонда</span></div>
+    <div class="metric"><b>4</b><span>фазы развития</span></div>
+    <div class="metric"><b>$5K</b><span>мин. вход</span></div>
+    <div class="metric"><b>20–35%</b><span>IRR цель</span></div>
+  </div>
+</section>
+
+<div class="container"><p class="legend">Локальная реконструкция сайта; не является точной копией опубликованной версии. Цены, доходность, налоги и требования участия приведены ориентировочно и требуют независимой проверки. Новые площадки внесены без неподтверждённых оценок скидок и доступа нерезидентов.</p></div>
+
+<section id="roadmap" class="section">
+  <div class="container">
+    <h2>Дорожная карта</h2>
+    <p class="section-sub">4 фазы развития фонда. От первых пилотных сделок $5K с ROI 30–70% до мультистранового фонда $1M+ с IRR 20–35%.</p>
+    <div class="phases" id="phases"></div>
+  </div>
+</section>
+
+<section id="platforms" class="section section-alt">
+  <div class="container">
+    <h2>Аукционные платформы</h2>
+    <p class="section-sub">Государственные и коммерческие аукционы по регионам мира. С детализацией по типам активов. Требования к участникам необходимо проверять у организатора торгов.</p>
+    <div class="filters">
+      <input id="search" type="search" placeholder="Поиск по названию, стране или сайту…">
+      <div class="chips" id="region-chips"></div>
+      <div class="chips" id="type-chips"></div>
+    </div>
+    <p class="found" id="found"></p>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section id="rating" class="section">
+  <div class="container">
+    <h2>Рейтинг стран</h2>
+    <p class="section-sub">Сравнительный анализ: оценка по 8 критериям (0–10 баллов), итог — сумма из 80.</p>
+    <div class="table-wrap">
+      <table class="rating" id="rating-table"></table>
+    </div>
+    <p class="legend">Легенда: 9–10 / 7–8 / 5–6 / 3–4 / 1–2 · ★★★ — рекомендуется для первого входа · 🆕 — предварительная оценка отсутствует</p>
+  </div>
+</section>
+
+<section id="legal" class="section section-alt">
+  <div class="container">
+    <h2>Варианты участия через юр.лицо</h2>
+    <p class="section-sub">13 типов юридических лиц для участия в торгах. Налоговые ставки, условия и расходы в карточках взяты из прежней версии и могут быть устаревшими; проверяйте их с профильными специалистами.</p>
+    <div class="grid-legal" id="legal-grid"></div>
+  </div>
+</section>
+
+<section id="agents" class="section">
+  <div class="container">
+    <h2>Местные агенты и посредники</h2>
+    <p class="section-sub">6 типов агентов — как искать и типовые условия.</p>
+    <div class="grid-agents" id="agents-grid"></div>
+  </div>
+</section>
+
+<section id="fund" class="section section-alt">
+ <div class="container"><h2>Структура международного инвестиционного фонда</h2>
+ <p class="section-sub">Дополнено по опубликованному сайту: юрисдикции фонда, страны покупки, структура и подготовка к запуску. Условия и налоговый режим необходимо проверить с местными специалистами.</p>
+ <div class="grid-legal">
+ <div class="mini"><h3>1. Юрисдикции фонда</h3><p>ОАЭ (DIFC / ADGM), Каймановы острова, BVI, Кипр, Люксембург и Мальта — возможные направления для анализа. Грузия также рассматривается в опубликованной стратегии; применимость VZP к деятельности фонда не подтверждена.</p></div>
+ <div class="mini"><h3>2. Страны покупки</h3><p>Сравнивайте рынок, право владения, доступ к торгам, валютные и санкционные ограничения. Местное SPV может потребовать отдельной регистрации и отчётности.</p></div>
+ <div class="mini"><h3>3. Структура</h3><p>Инвесторы → фонд → управляющая компания → местное SPV → актив. Конкретная структура, лицензии и распределение рисков зависят от законодательства и договора.</p></div>
+ <div class="mini"><h3>4. Подготовка запуска</h3><p>Определить стратегию и бюджет; проверить юрисдикции и лицензии; привлечь юристов и налоговых консультантов; подготовить документы, банковскую инфраструктуру, KYC и due diligence; определить расходы и план сделок.</p></div>
+ </div></div></section>
+
+<footer class="footer">
+  <div class="container">
+    <p><b>DAF International</b> · локальная версия <span class="version-badge">v2.41</span></p>
+    <p class="sources">Источники данных: правительственные порталы (USA.gov, GSA, Treasury, PMO Philippines, LED Thailand, DJKN Indonesia, MSTC India, FBR Pakistan), судебные системы (ZVG-Portal, BOE, e-leilões, e-licytacje, Taobao Judicial, JD Judicial, Bid-In Israel), таможенные аукционы (BOC Philippines, Mazad Aljomrok Qatar), коммерческие платформы (Copart, Pickles, USS, Troostwijk, Mazad, Ezdad, Qahtan, BAANKNET, eAuctionsIndia) и аналитические обзоры. Новые источники: <a href="https://www.fina.hr/en/e-auction">FINA</a>, <a href="https://e-justice.europa.eu/topics/court-procedures/judicial-auctions/si_en">European e-Justice</a>, <a href="https://www.kra.go.ke/helping-tax-payers/faqs/customs-public-auctions">KRA</a>, <a href="https://www.turners.co.nz/Trucks-Machinery/Auctions/">Turners</a>, <a href="https://www.irs.gov/businesses/small-businesses-self-employed/auctions-of-real-and-personal-property">IRS</a>. Старые количественные данные требуют перепроверки.</p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

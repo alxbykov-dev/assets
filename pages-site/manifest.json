@@ -1,0 +1,65 @@
+{
+  "name": "DAF International — Distressed Assets Fund",
+  "short_name": "DAF Fund",
+  "description": "Международный инвестиционный фонд дистрессовых активов: 86 аукционов, 28 стран, оффшорная структура, дорожная карта 2025–2028+",
+  "id": "/",
+  "start_url": "https://assets.alxbykov.ru/",
+  "scope": "https://assets.alxbykov.ru/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a1d2e",
+  "theme_color": "#c9a45c",
+  "categories": ["finance", "business", "productivity"],
+  "lang": "ru",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Дорожная карта",
+      "short_name": "Карта",
+      "description": "4 фазы развития фонда 2025–2028+",
+      "url": "/#roadmap",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Платформы",
+      "short_name": "Аукционы",
+      "description": "86 мировых аукционов дистрессовых активов",
+      "url": "/#platforms",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Рейтинг стран",
+      "short_name": "Рейтинг",
+      "description": "Сравнительный анализ 28 стран",
+      "url": "/#ratings",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Оффшорная стратегия",
+      "short_name": "Фонд",
+      "description": "Структура международного фонда",
+      "url": "/#offshore",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
