@@ -1,0 +1,24 @@
+# зависимости и сборка
+node_modules/
+.next/
+out/
+.bun/
+
+# секреты и локальное окружение (в репозитории остаётся только .env.example)
+.env
+.env.*
+!.env.example
+
+# базы данных
+*.db
+*.db-journal
+db/
+
+# логи и служебное
+*.log
+dev.log
+server.log
+tool-results/
+upload/
+.vercel/
+.DS_Store

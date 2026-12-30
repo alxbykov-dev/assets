@@ -1,0 +1,35 @@
+assets.alxbykov.ru — резервные копии исходников (GitHub, каталог /backups)
+==========================================================================
+
+ПРАВИЛО: при любом изменении сайта версия в src/lib/version.ts поднимается,
+создаётся копия scripts/backup.sh → backups/assets_v<версия>_<дата>.zip
+и коммитится в репозиторий. Подробности: docs/VERSIONING.md
+
+ТЕКУЩАЯ КОПИЯ
+- assets_v2.44_2026-12-30_11_09.zip — версия сайта v2.44 от 2026-12-30 11:09
+- Подготовка публичного репозитория: чистка секретов/инфраструктуры,
+  лицензия MIT, правило версионирования и бэкапов
+
+СОДЕРЖИМОЕ АРХИВА
+- src/, prisma/, public/    исходники Next.js-сайта и статика
+- scripts/                  утилиты (включая сам backup.sh)
+- static-site/              статическая версия v2.41 (замороженный снимок)
+- docs/                     отчёт проверки данных, правила версионирования
+- конфиги: package.json/-lock, tsconfig, next.config.ts, tailwind.config.ts,
+  postcss.config.mjs, components.json, eslint.config.mjs, Caddyfile,
+  .env.example, AGENTS.md, README.md, LICENSE
+
+НЕ ВХОДИТ
+- node_modules/, .next/      зависимости и сборка (bun install / npm install)
+- .env                       секреты только в окружении, в архиве лишь .env.example
+- *.db, логи, .git, сам каталог backups/
+
+ВОССТАНОВЛЕНИЕ
+1. Распаковать архив в каталог проекта
+2. cp .env.example .env — заполнить NEXTAUTH_SECRET, ADMIN_EMAIL, ADMIN_PASSWORD
+3. bun install (или npm install)
+4. bun run build && bun run start
+
+РОТАЦИЯ
+Скрипт оставляет 3 последние копии в HEAD репозитория; более старые
+сохраняются в истории git. Имена: assets_v<версия>_<дата>_<время>.zip
