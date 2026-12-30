@@ -1,6 +1,8 @@
 name: Inspect release asset
 
 on:
+  push:
+    branches: ["arena/0aa35aa4-assets"]
   workflow_dispatch:
 
 jobs:
