@@ -114,10 +114,7 @@ assets/
 
 ## Author
 
-**Alexander Bykov** — [@alxbykov-dev](https://github.com/alxbykov-dev)
-
 - Portfolio: [alxbykov.ru](https://alxbykov.ru) · [alxbykov.com](https://alxbykov.com)
-- Other public projects: [ACADEM_SQL](https://github.com/alxbykov-dev/ACADEM_SQL)
 
 ---
 
